@@ -1,0 +1,6 @@
+.env
+.env.local
+.pytest_cache/
+problem_stament.txt
+__pycache__/
+.venv/
